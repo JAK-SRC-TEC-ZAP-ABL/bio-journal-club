@@ -1,0 +1,4 @@
+interface:
+  display_name: "生物医学组会与文献解读"
+  short_description: "像师兄带你逐图讲论文，直接在对话里写上屏短句、口播、课题借鉴和答疑"
+  default_prompt: "使用 $bio-journal-club 在聊天里逐页讲这篇文献，20 分钟，我自己排 PPT，请讲明白每张关键图和为什么做下一步。"

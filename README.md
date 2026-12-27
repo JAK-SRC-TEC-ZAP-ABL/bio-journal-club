@@ -1,2 +1,66 @@
-# bio-journal-club
-🧬 An AI-powered skill for biomedical paper interpretation, journal club presentations, critical appraisal, and research inspiration.
+# 🧬 Bio Journal Club
+
+**让每一篇科研文献都能读懂、讲清楚、学以致用。**
+
+An AI-powered skill for biomedical paper interpretation, journal club presentations, critical appraisal, and research inspiration.
+
+这是为医学生、研究生、临床医生及生物信息学研究者设计的 AI 文献解读 Skill。提供一篇论文，默认直接在聊天里得到一场 20 分钟、13 页的中文文献汇报。上屏文字与口播分开写，方便你自己排 PPT。
+
+## ✨ 核心功能
+
+| 汇报环节 | 你会得到什么 |
+| --- | --- |
+| 📖 文献精读 | 研究背景、科学问题、技术路线图 |
+| 🔬 方法讲解 | 用通俗语言解释分析原理、比较对象和筛选依据 |
+| 📊 逐张 Figure 解读 | 选哪些分图、怎么摆、坐标怎么看、结果说明什么 |
+| 🎤 逐页汇报 | 上屏短句、可照读讲稿、自然过渡和时间安排 |
+| 💡 批判性阅读 | 创新点、证据局限，以及对本人课题的启发 |
+| 🙋 模拟答辩 | 讨论问题、导师可能追问的 5 个问题及建议回答 |
+
+## 🎯 核心解读逻辑
+
+```text
+研究背景与科学问题
+        ↓
+为什么开展这一步？
+        ↓
+用了什么数据？比较的是谁？
+        ↓
+采用什么方法？原理是什么？
+        ↓
+图片怎么看？得到了什么结果？
+        ↓
+还缺哪条证据？为什么继续下一步？
+        ↓
+最终解决了什么科学问题？
+        ↓
+创新点与局限性
+        ↓
+对自己的课题有什么借鉴意义？
+```
+
+## 试着这样问
+
+> 用 $bio-journal-club 帮我讲这篇论文，大概 20 分钟。哪几张图值得讲？PPT 上写什么？我自己没做过这些分析，帮我从头到尾讲明白，最后说说对我的课题有什么启发。
+
+> 用 $bio-journal-club 按同样的讲法梳理这批结果。先解释怎么分组，再讲每一步得到什么、为什么做下一步。保留没有重复出来的结果。
+
+> 用 $bio-journal-club 帮我准备开题。分清已有证据和计划，最后讲清导师最可能追问的几个问题。
+
+## 会得到怎样的回答
+
+先给选图建议和时间表，再逐页给出图片位置、可直接贴到 PPT 上的短句和可照读的口播。每一步用一个还没解决的问题引出下一步。
+
+> 刚才我们看的是一整块组织。假如表达这个受体的免疫细胞变多，即使每个细胞的表达量没变，整块组织测出来的数值也可能升高。那这个受体到底主要是由哪类细胞表达的？
+
+最后讲文章的优点与局限、对自己课题的启发、三个讨论问题、五组现场问答，以及最值得排练的几页。只问一张图时只讲那张图。实际出图、Word 和 PPT 按需另做。
+
+[完整节奏](bio-journal-club/references/talk.md) · [两页连续口播示例](bio-journal-club/references/voice.md) · [技能说明](bio-journal-club/SKILL.md)
+
+## 安装
+
+把仓库里的 `bio-journal-club` 文件夹完整复制到 `~/.codex/skills/` 或项目的 `.agents/skills/` 下，确认文件夹内直接包含 `SKILL.md`。在新会话中调用。无需安装第三方项目。原文阅读能力取决于运行环境及论文访问权限。
+
+## 参考与隐私
+
+上屏文字与讲者备注分开组织的思路参考 [Slidev](https://sli.dev/guide/syntax#notes)，保留原始证据出处的思路参考 [Manubot](https://github.com/manubot/rootstock)。本仓库使用独立编写的中文讲解流程和虚构教学示例，不含个人对话或未发表研究材料。
